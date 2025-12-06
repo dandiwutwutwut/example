@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>NStore</title>
+    <link rel="icon" href="./assets/images/favicon.png" type="image/png">
+
+    <!-- bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./assets/css/app.css">
+    <!-- app -->
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <script src="./assets/js/app.js"></script>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg fixed-top bg-white border-bottom">
+        <div class="container py-2">
+            <div class="navbar-brand fw-semibold">NStore</div>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <div class="nav-link load-page" data-page="/">
+                            <i class="bi bi-house"></i> Home
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <div class="nav-link load-page" data-page="produk">
+                            <i class="bi bi-bag"></i> Produk
+                        </div>
+                    </li>
+                </ul>
+                <div>
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <div class="nav-link load-page" data-page="kontak">
+                                <i class="bi bi-whatsapp"></i> Kontak
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <div class="container" id="app">
+    </div>
+    <footer>
+        <div class="container py-3 text-end">
+            <small class="text-muted">&copy; NStore 2023</small>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
